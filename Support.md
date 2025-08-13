@@ -12,7 +12,7 @@ _Last updated: 2025-08-14_
 ### Quick Links
 - **Contact:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
 - **Privacy Policy:** (https://github.com/LeeShinwon/LeeShinwon/wiki/Privacy-Policy)
-- **Report a Bug / Request a Feature:** (link to GitHub Issues or form)
+- **Report a Bug / Request a Feature:** (https://github.com/LeeShinwon/Play-Melody/issues)
 - **Supported Platforms:** Mac (macOS 15+)
 
 ---
@@ -79,7 +79,7 @@ A. Yes. If alignment looks flipped after rotation, return to the home screen and
 ### 빠른 링크
 - **문의 이메일:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
 - **개인정보 처리방침:** (https://github.com/LeeShinwon/LeeShinwon/wiki/Privacy-Policy)
-- **버그 신고 / 기능 제안:** (GitHub Issues 또는 폼 링크)
+- **버그 신고 / 기능 제안:** (https://github.com/LeeShinwon/Play-Melody/issues)
 - **지원 플랫폼:** Mac (macOS 15+)
 
 ---
