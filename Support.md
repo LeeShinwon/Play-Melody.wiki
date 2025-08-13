@@ -24,7 +24,6 @@ Play Melody is a camera-based music app that lets you **play melodies with your 
 ---
 
 ### Get Started
-## Get Started
 
 1. **Flow:** **Welcome → Guide → Practice → Play**  
 
@@ -92,7 +91,6 @@ Play Melody는 **손가락 제스처로 멜로디를 연주**하는 카메라 �
 ---
 
 ### 시작하기
-## 시작하기
 
 1. **진행 순서:** **Welcome → Guide → Practice → Play**  
 
